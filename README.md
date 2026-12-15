@@ -74,3 +74,4 @@ Under your Documents folder in the Native Instruments Vintage Compressors subfol
 Vintage Compressors is a Native Instruments product. Native Instruments, the Native Instruments logo, and the compressor model names are trademarks of their respective owners. Plugin format names VST3 and AAX belong to their respective developers.
 
 <!-- m:833406b110 -->
+
